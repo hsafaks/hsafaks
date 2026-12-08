@@ -1,16 +1,14 @@
-## Hi there 👋
+# Hi, I'm Hasan Şafakçılar 👋
 
-<!--
-**hsafaks/hsafaks** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Independent Android developer from Konya, Türkiye. I build and ship my own apps on Google Play as a solo developer. My app source code is kept in private repositories.
 
-Here are some ideas to get you started:
+## Apps on Google Play
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🌙 [Savm: Oruç, Namaz ve Kur'an](https://play.google.com/store/apps/details?id=com.savm.oructakip)
+A fasting, prayer-time and Quran companion app built with **Flutter**, with a **Wear OS** version for smartwatches (Galaxy Watch tested).
+
+### 💸 [TriGets](https://play.google.com/store/apps/details?id=com.trigets.app)
+A private, completely free and offline expense tracker for Android: no ads, no account, no internet permission. Includes travel and group budgets, detailed reports, PDF/CSV/JSON export, encrypted local backup and optional fingerprint lock.
+
+## What I work with
+Flutter · Dart · Kotlin · Android · Wear OS · Google Play Console · AI image/video tools (ComfyUI, LTX)
